@@ -187,10 +187,11 @@ nav ul li a {
 /* Main Features Section CSS */
 .main-features {
     width: 100%;
-    padding: 60px 40px;
+    padding: 60px 130px;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    
     
 }
 
@@ -255,22 +256,25 @@ nav ul li a {
 .experience-box {
     position: absolute;
     bottom: -30px;
-    left: 30px;
+   left: -30px;
     background: #FF900E;
     padding: 25px 35px;
     border-radius: 10px;
     color: #fff;
     text-align: center;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+   
 }
 
 .experience-box h1 {
     font-size: 32px;
     font-weight: 800;
+   
 }
 
 .experience-box p {
     margin-top: -5px;
+    
 }
 
 /* Responsive */
