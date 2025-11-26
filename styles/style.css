@@ -243,7 +243,7 @@ nav ul li a {
 
 /* Right */
 .features-right {
-    width: 35%;
+    width: 40%;
     position: relative;
 }
 
@@ -256,9 +256,9 @@ nav ul li a {
 .experience-box {
     position: absolute;
     bottom: -30px;
-   left: -30px;
+    left: -50px;
     background: #FF900E;
-    padding: 25px 35px;
+    padding: 20px 40px;
     border-radius: 10px;
     color: #fff;
     text-align: center;
@@ -289,5 +289,156 @@ nav ul li a {
     .experience-box {
         left: 50%;
         transform: translateX(-50%);
+    }
+}
+
+/* last section */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 0;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #777;
+}
+
+.fact-cards {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.fact-card {
+    background-color: #fff;
+    padding: 20px;
+    width: 22%;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fact-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.fact-card .icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.count {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+/* Responsive */
+
+@media (max-width: 768px) {
+    .fact-card {
+        width: 45%;
+    }
+}
+
+@media (max-width: 480px) {
+    .fact-card {
+        width: 100%;
+    }
+}
+
+/* Footer  Section */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Sponsors Section */
+.sponsors-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.sponsors-section h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.sponsors-section p {
+    color: #777;
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    font-size: 1rem;
+}
+
+/* Sponsor Logos */
+.sponsor-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.sponsor-logos img {
+    width: 120px;
+    opacity: 0.8;
+    transition: 0.3s;
+}
+
+.sponsor-logos img:hover {
+    opacity: 1;
+}
+
+/* Footer */
+.footer {
+    background: #fff1e2;
+    padding: 20px;
+    text-align: center;
+    margin-top: 50px;
+    border-radius: 10px;
+    width: 85%;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer p {
+    color: #444;
+    font-size: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .sponsor-logos img {
+        width: 90px;
     }
 }
