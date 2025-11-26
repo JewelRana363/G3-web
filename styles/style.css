@@ -9,3 +9,281 @@
   font-variation-settings:
     "wdth" 100;
 }
+ .common-dark3{
+    
+    font-size: 18px;
+    color: #727272;
+ }
+ .common-dark1{
+    font-size: 64px;
+    color: #131313;
+ }
+ .common-color{
+    color: #FF900E;
+ }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.bg-banner {
+    background: #fff4e6;
+}
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: #fff4e6;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+nav ul li a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+.menu-btn {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+}
+.hero h1 {
+    font-size: 45px;
+    font-weight: 800;
+}
+.hero p {
+    max-width: 600px;
+    margin: 15px auto;
+    color: #555;
+}
+.hero button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background: #FF900E;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.hero-img {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+.hero-img img {
+    width: 100%;
+    border-radius: 10px;
+}
+/* Responsive */
+@media (max-width: 768px) {
+    nav ul {
+        position: absolute;
+        top: 70px;
+        right: -100%;
+        background: #fff4e6;
+        width: 200px;
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+        transition: 0.4s;
+    }
+    nav ul.active {
+        right: 0;
+    }
+    .menu-btn {
+        display: block;
+    }
+}
+/* Features Section CSS */
+.features {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 60px 40px;
+   
+}
+
+.features-left {
+    width: 50%;
+}
+
+.img-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.img-grid img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.features-right {
+    width: 40%;
+}
+
+.features-right h2 {
+    font-size: 32px;
+    line-height: 1.4;
+    color: #444;
+}
+
+.features-right h2 span {
+    font-weight: 700;
+    color: #000;
+}
+
+.features-right .highlight {
+    color: #FF900E;
+}
+
+.features-right p {
+    margin: 20px 0;
+    color: #555;
+    line-height: 1.6;
+}
+
+.features-right button {
+    padding: 12px 25px;
+    border: none;
+    background:#FF900E;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .features {
+        flex-direction: column;
+        text-align: center;
+    }
+    .features-left, .features-right {
+        width: 100%;
+    }
+}
+
+/* Main Features Section CSS */
+.main-features {
+    width: 100%;
+    padding: 60px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+/* Left */
+.features-left {
+    width: 50%;
+}
+
+.features-left h2 {
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.features-left .line {
+    display: inline-block;
+    width: 4px;
+    height: 40px;
+    background: #FF900E;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.subtitle {
+    margin: 15px 0 25px 0;
+    color: #555;
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+.feature-box {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.feature-box h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.feature-box p {
+    color: #666;
+    line-height: 1.5;
+}
+
+/* Right */
+.features-right {
+    width: 35%;
+    position: relative;
+}
+
+.main-img {
+    width: 100%;
+    border-radius: 12px;
+    
+}
+
+.experience-box {
+    position: absolute;
+    bottom: -30px;
+    left: 30px;
+    background: #FF900E;
+    padding: 25px 35px;
+    border-radius: 10px;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.experience-box h1 {
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.experience-box p {
+    margin-top: -5px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .main-features {
+        flex-direction: column;
+        text-align: left;
+    }
+    .features-left, .features-right {
+        width: 100%;
+    }
+    .experience-box {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}

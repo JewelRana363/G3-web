@@ -4,14 +4,101 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>G3 Architecture Website</title>
+    <link rel="stylesheet" href="styles/style.css">
 </head>
-<body>
-    <header>
-
-    </header>
+<body class="open-sans">
+    <section class="bg-banner">
     
-    <main>
+ <header>
+<div class="logo">G3 Architects</div>
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+<nav>
+<ul id="menu">
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Contact Us</a></li>
+<li><a href="#">Login</a></li>
+</ul>
+</nav>
+</header>
 
+
+<section class="hero">
+<h1 class="common-dark1">Brand New<br>Group of Architects</h1>
+<p class="common-dark3">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even</p>
+<button class="common-color">Explore More</button>
+
+
+<div class="hero-img">
+<img src="g3-architects-resources/images/banner.png" alt="">
+</div>
+</section>
+
+
+<script>
+function toggleMenu() {
+document.getElementById('menu').classList.toggle('active');
+}
+</script>
+</section>
+<!-- Features Section HTML -->
+<section class="features">
+    <div class="features-left">
+        <div class="img-grid">
+           <img src="g3-architects-resources/images/team1.png" alt="">
+           <img src="g3-architects-resources/images/team2.png" alt="">
+           <img src="g3-architects-resources/images/team3.png" alt="">
+           <img src="g3-architects-resources/images/team4.png" alt="">
+        </div>
+    </div>
+
+    <div class="features-right common-dark1">
+        <h2 class="common-dark1">Quick list <span>of Our</span><br><span class="highlight">Features</span></h2>
+        <p class="common-dark3">
+            There are many variations of passages of Lorem Ipsum available,
+            but the majority have suffered alteration in some form, by injected
+            humour, or randomised words which don't look even
+        </p>
+        <button class="common-color">Explore More</button>
+    </div>
+</section>
+
+    <main>
+<!-- Main Features Section -->
+<section class="main-features">
+    <div class="features-left">
+        <h2 class="common-dark1"><span class="line"></span> Features you will<br> love & enjoy</h2>
+        <p class="subtitle common-dark3">
+            There are many variations of passages of Lorem Ipsum available, but the majority have
+            suffered alteration in some form, by injected humour, or randomised words which don't look even
+        </p>
+
+        <div class="feature-box">
+            <h3 class="common-dark1">Dekktop & Mobile Version</h3>
+            <p class="common-dark3">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form...</p>
+        </div>
+        <div class="feature-box">
+            <h3 class="common-dark1">Drag & Drop Builder</h3>
+            <p class="common-dark3">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form...</p>
+        </div>
+        <div class="feature-box">
+            <h3 class="common-dark1">Awesome Modern Design</h3>
+            <p class="common-dark3">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form...</p>
+        </div>
+        <div class="feature-box">
+            <h3 class="common-dark1">Super Easy to Edit</h3>
+            <p class="common-dark3">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form...</p>
+        </div>
+    </div>
+
+    <div class="features-right">
+        <img src="g3-architects-resources/images/architect.png" alt="Features Image" class="main-img">
+        <div class="experience-box">
+            <h1>10+ Year</h1>
+            <p>Experience</p>
+        </div>
+    </div>
+</section>
     </main>
 
     <footer>
